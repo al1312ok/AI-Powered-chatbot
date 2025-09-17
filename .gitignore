@@ -1,0 +1,12 @@
+__pycache__
+.venv
+chrma_db
+uploads
+upload
+.env
+.env.local
+chunks.json
+src/__pycache__
+frontend/.next
+frontend/node_modules
+frontend/.envo

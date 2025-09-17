@@ -1,0 +1,64 @@
+# # Core
+# numpy>=1.26.4,<2.0
+# pandas>=2.0.0
+# tqdm>=4.66.0
+
+# # PDF handling
+# pdfplumber>=0.11.0
+# PyPDF2>=3.0.0
+
+# # Vector DB
+# chromadb>=0.5.3
+
+# # Web server
+# fastapi>=0.110.0
+# uvicorn>=0.29.0
+# python-multipart>=0.0.9
+
+# # Local models
+# transformers>=4.42.0
+# torch>=2.2.0
+
+# # Embeddings (local)
+# sentence-transformers
+
+# # HF Hub + dotenv
+# huggingface-hub>=0.24.0
+# python-dotenv>=1.0.0
+
+
+# Core
+numpy>=1.26.4,<2.0
+pandas>=2.0.0
+tqdm>=4.66.0
+
+# PDF handling
+pdfplumber>=0.11.0
+PyPDF2>=3.0.0
+
+# Other document types
+python-docx>=1.0.1
+openpyxl>=3.1.2
+
+# Vector DB
+chromadb>=0.5.3
+
+# Web server
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# Local models
+transformers>=4.42.0
+torch>=2.2.0
+sentence-transformers
+
+# HF Hub + dotenv
+huggingface-hub>=0.24.0
+python-dotenv>=1.0.0
+
+# HTTP requests
+requests>=2.31.0
+
+openai>=1.40.0
+
